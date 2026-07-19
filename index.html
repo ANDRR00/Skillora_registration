@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skillora — Log In or Join</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="desk">
+
+    <div class="desk-header">
+      <span class="mark">§</span>
+      <span class="wordmark">Skillora</span>
+    </div>
+
+    <div class="stage" id="stage">
+
+      <!-- SCREEN 1: LANDING -->
+      <section class="screen center" id="screen-landing">
+        <div class="screen-inner landing-inner">
+          <p class="eyebrow">The guild ledger</p>
+          <h1 class="hero-title">Where craft<br>meets client.</h1>
+          <p class="hero-sub">One roll call for freelancers and the companies who hire them.</p>
+
+          <div class="card-row">
+            <button class="id-card" id="toLogin" type="button">
+              <span class="rivet rivet-l"></span><span class="rivet rivet-r"></span>
+              <span class="card-eyebrow">Card No. 01</span>
+              <span class="card-title">Log In</span>
+              <span class="card-sub">Already carry a Skillora card</span>
+              <span class="card-stub">MEMBER · ACCESS</span>
+            </button>
+
+            <button class="id-card" id="toSignup" type="button">
+              <span class="rivet rivet-l"></span><span class="rivet rivet-r"></span>
+              <span class="card-eyebrow">Card No. 02</span>
+              <span class="card-title">Sign Up</span>
+              <span class="card-sub">Get your name in the ledger</span>
+              <span class="card-stub">NEW · ENTRY</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 2: LOGIN -->
+      <section class="screen right" id="screen-login">
+        <div class="screen-inner">
+          <button class="back-btn" id="loginBack" type="button">← Back</button>
+          <div class="form-card">
+            <p class="card-eyebrow small">Card No. 01</p>
+            <h2>Welcome back</h2>
+            <p class="form-lede">Log in to keep working the ledger.</p>
+
+            <form id="loginForm">
+              <div class="form-group full">
+                <label for="loginEmail">Email *</label>
+                <input type="email" placeholder="you@example.com" required id="loginEmail">
+              </div>
+
+              <div class="form-group full">
+                <label for="loginPassword">Password *</label>
+                <input type="password" placeholder="Enter password" required id="loginPassword">
+              </div>
+
+              <div class="form-row-between">
+                <label class="checkbox inline">
+                  <input type="checkbox" id="rememberMe">
+                  <span>Remember me</span>
+                </label>
+                <a href="#" class="text-link">Forgot password?</a>
+              </div>
+
+              <button class="submit-btn" type="submit" id="loginSubmit">Log In</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 3: ROLE SELECT -->
+      <section class="screen right" id="screen-role">
+        <div class="screen-inner landing-inner">
+          <button class="back-btn" id="roleBack" type="button">← Back</button>
+          <p class="eyebrow">Card No. 02</p>
+          <h2 class="hero-title small">Which seat<br>are you taking?</h2>
+          <p class="hero-sub">Pick a side of the table. You can't be both — yet.</p>
+
+          <div class="card-row">
+            <button class="id-card" id="toEmployer" type="button">
+              <span class="rivet rivet-l"></span><span class="rivet rivet-r"></span>
+
+              <span class="card-eyebrow">Card No. 01A</span>
+              <span class="card-title">I'm Hiring</span>
+
+              <span class="card-features">
+                <span>Publish freelance projects and job opportunities</span>
+                <span>Browse freelancer profiles, resumes, and portfolios</span>
+                <span>Recruit professionals for freelance, part-time, or full-time roles</span>
+                <span>Connect with qualified candidates quickly</span>
+              </span>
+
+              <span class="card-stub">EMPLOYER · SEAT</span>
+            </button>
+
+
+            <button class="id-card" id="toFreelancer" type="button">
+              <span class="rivet rivet-l"></span><span class="rivet rivet-r"></span>
+
+              <span class="card-eyebrow">Card No. 02B</span>
+              <span class="card-title">I'm Freelancing</span>
+
+              <span class="card-features">
+                <span>Browse freelance projects and job openings</span>
+                <span>Apply for work directly through the platform</span>
+                <span>Showcase completed projects automatically on your profile</span>
+                <span>Get discovered by companies looking for talent</span>
+              </span>
+
+              <span class="card-stub">FREELANCER · SEAT</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 4: EMPLOYER REGISTRATION -->
+      <section class="screen right" id="screen-employer">
+        <div class="screen-inner">
+          <button class="back-btn" id="employerBack" type="button">← Back</button>
+          <div class="form-card wide">
+            <p class="card-eyebrow small">Card No. 02A</p>
+            <h2>Employer Information</h2>
+            <p class="form-lede">Complete your company information.</p>
+
+            <form id="employerForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="co_companyName">Company Name *</label>
+                  <input id="co_companyName" type="text" placeholder="Enter company name" required>
+                </div>
+                <div class="form-group">
+                  <label for="co_companyOrigin">Company Origin *</label>
+                  <input id="co_companyOrigin" type="text" placeholder="Country / City" required>
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label for="co_email">Email *</label>
+                <input id="co_email" type="email" placeholder="example@gmail.com" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="co_password">Password *</label>
+                  <input id="co_password" type="password" placeholder="Enter password" required>
+                </div>
+                <div class="form-group">
+                  <label for="co_repeatPassword">Repeat Password *</label>
+                  <input id="co_repeatPassword" type="password" placeholder="Repeat password" required>
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label for="co_companyAddress">Company Address *</label>
+                <input id="co_companyAddress" type="text" placeholder="Company address" required>
+              </div>
+
+              <div class="form-group full">
+                <label for="co_companyDescription">What does your company do? *</label>
+                <textarea id="co_companyDescription" placeholder="Describe your company and services..."
+                  required></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="co_companyWebsite">Company Website</label>
+                  <input id="co_companyWebsite" type="url" placeholder="https://example.com">
+                </div>
+                <div class="form-group">
+                  <label for="co_companyPhone">Company Phone Number *</label>
+                  <input id="co_companyPhone" type="tel" placeholder="+995 5XX XX XX XX" required>
+                </div>
+              </div>
+
+              <label class="checkbox">
+                <input type="checkbox" id="co_terms" required>
+                <span>Yes, I understand and agree to the <strong>Terms of Service</strong>, including the <strong>User
+                    Agreement</strong> and <strong>Privacy Policy</strong>.</span>
+              </label>
+
+              <button class="submit-btn" type="submit" id="co_submitBtn">Create Account</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 5: FREELANCER REGISTRATION -->
+      <section class="screen right" id="screen-freelancer">
+        <div class="screen-inner">
+          <button class="back-btn" id="freelancerBack" type="button">← Back</button>
+          <div class="form-card wide">
+            <p class="card-eyebrow small">Card No. 02B</p>
+            <h2>Freelancer Information</h2>
+            <p class="form-lede">Complete your personal information.</p>
+
+            <form id="freelancerForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fl_firstName">First Name *</label>
+                  <input type="text" placeholder="First name" required id="fl_firstName">
+                </div>
+                <div class="form-group">
+                  <label for="fl_lastName">Last Name *</label>
+                  <input type="text" placeholder="Last name" required id="fl_lastName">
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label for="fl_email">Email *</label>
+                <input type="email" placeholder="example@gmail.com" required id="fl_email">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fl_password">Password *</label>
+                  <input type="password" placeholder="Enter password" required id="fl_password">
+                </div>
+                <div class="form-group">
+                  <label for="fl_repeatPassword">Repeat Password *</label>
+                  <input type="password" placeholder="Repeat password" required id="fl_repeatPassword">
+                </div>
+              </div>
+
+              <div class="form-row three">
+                <div class="form-group">
+                  <label for="fl_city">City *</label>
+                  <input type="text" placeholder="City" required id="fl_city">
+                </div>
+                <div class="form-group">
+                  <label for="fl_street">Street *</label>
+                  <input type="text" placeholder="Street" required id="fl_street">
+                </div>
+                <div class="form-group">
+                  <label for="fl_postalCode">Postal Code *</label>
+                  <input type="text" placeholder="Postal code" required id="fl_postalCode">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fl_personalId">Personal ID Number *</label>
+                  <input type="text" placeholder="11 digit ID" required id="fl_personalId">
+                </div>
+                <div class="form-group">
+                  <label for="fl_birthDate">Date of Birth *</label>
+                  <input type="date" required id="fl_birthDate">
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label for="fl_aboutMe">About Me</label>
+                <textarea placeholder="Tell clients something about yourself..." id="fl_aboutMe"></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fl_portfolio">Portfolio</label>
+                  <input type="url" placeholder="https://github.com/username" id="fl_portfolio">
+                </div>
+                <div class="form-group">
+                  <label for="fl_resume">Resume</label>
+                  <input type="file" id="fl_resume">
+                </div>
+              </div>
+
+              <label class="checkbox">
+                <input type="checkbox" id="fl_terms" required>
+                <span>Yes, I understand and agree to the <strong>Terms of Service</strong>, including the <strong>User
+                    Agreement</strong> and <strong>Privacy Policy</strong>.</span>
+              </label>
+
+              <button class="submit-btn" type="submit" id="fl_submitBtn">Create Account</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
